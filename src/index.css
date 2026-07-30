@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .material-symbols-outlined.fill-1 {
+    font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+
+  .clinic-shadow {
+    box-shadow: 0 4px 20px rgba(26, 46, 68, 0.05);
+  }
+
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(26, 46, 68, 0.08);
+  }
+
+  .hover-cyan-card {
+    transition: all 0.3s ease;
+  }
+  .hover-cyan-card:hover {
+    background-color: #2cced2 !important;
+    border-color: #2cced2 !important;
+  }
+  .hover-cyan-card:hover * {
+    color: #ffffff !important;
+  }
+
+  .hero-slide {
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    position: absolute;
+    inset: 0;
+  }
+  .hero-slide.active {
+    opacity: 1;
+  }
+}
