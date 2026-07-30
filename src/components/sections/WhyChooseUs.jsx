@@ -26,13 +26,13 @@ export const WhyChooseUs = () => {
   ];
 
   return (
-    <section className="py-section-padding px-margin-mobile md:px-gutter bg-surface">
+    <section className="py-14 lg:py-20 px-4 sm:px-6 md:px-8 bg-white">
       <SectionHeader
         eyebrow="Why Medixa"
         title="Setting the Standard for Patient Care"
       />
 
-      <div className="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+      <div className="max-w-container-max mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
         {features.map((feature, idx) => (
           <div
             key={idx}

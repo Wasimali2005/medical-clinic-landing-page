@@ -1,7 +1,7 @@
-import doctorSarah from '../assets/images/doctor-sarah.jpg';
-import doctorMichael from '../assets/images/doctor-michael.jpg';
-import doctorElena from '../assets/images/doctor-elena.jpg';
-import doctorDavid from '../assets/images/doctor-david.jpg';
+import doctorSarah from '../assets/images/doctor-sarah.png';
+import doctorMichael from '../assets/images/doctor-michael.png';
+import doctorElena from '../assets/images/doctor-elena.png';
+import doctorDavid from '../assets/images/doctor-david.png';
 
 export const doctorsData = [
   {

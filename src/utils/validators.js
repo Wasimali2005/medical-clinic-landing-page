@@ -38,16 +38,12 @@ export const validatePhone = (phone) => {
   if (!phone || !phone.trim()) {
     return 'Phone number is required';
   }
-  const trimmed = phone.trim();
-  // Strong Regex for phone numbers (E.164 and common international formats, 7-15 digits)
-  const phoneRegex = /^\+?[0-9\s\-().]{7,20}$/;
-  if (!phoneRegex.test(trimmed)) {
-    return 'Please enter a valid phone number (e.g. +1 (555) 000-0000)';
+  const digitsOnly = phone.replace(/\D/g, '');
+  if (digitsOnly.length !== 11) {
+    return 'Pakistani phone number must be exactly 11 digits (e.g. 03374005515)';
   }
-  // Count actual digits
-  const digitCount = (trimmed.match(/\d/g) || []).length;
-  if (digitCount < 7 || digitCount > 15) {
-    return 'Phone number must contain between 7 and 15 numeric digits';
+  if (!digitsOnly.startsWith('03')) {
+    return 'Pakistani mobile numbers must start with 03 (e.g. 03374005515)';
   }
   return null;
 };

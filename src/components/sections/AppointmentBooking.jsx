@@ -1,5 +1,5 @@
 import React from 'react';
-import bookingSideImg from '../../assets/images/booking-side.jpg';
+import bookingSideImg from '../../assets/images/booking-side.png';
 import { FormField } from '../ui/FormField';
 import { useAppointmentForm } from '../../hooks/useAppointmentForm';
 
@@ -28,20 +28,20 @@ export const AppointmentBooking = () => {
   ];
 
   return (
-    <section className="py-section-padding px-margin-mobile md:px-gutter bg-surface-container" id="booking">
+    <section className="py-14 lg:py-20 px-4 sm:px-6 md:px-8 bg-gray-50/70" id="booking">
       <div className="max-w-container-max mx-auto">
-        <div className="bg-surface rounded-3xl overflow-hidden clinic-shadow flex flex-col lg:flex-row border border-outline-variant/50">
+        <div className="bg-white rounded-3xl overflow-hidden clinic-shadow flex flex-col lg:flex-row border border-gray-200/80">
           
           {/* Left Panel: Booking Form */}
-          <div className="lg:w-1/2 p-8 sm:p-12 lg:p-16 space-y-stack-lg">
-            <div className="space-y-4">
-              <span className="text-primary font-label-md text-label-md uppercase tracking-widest font-semibold">
+          <div className="lg:w-1/2 p-6 sm:p-10 lg:p-12 space-y-6">
+            <div className="space-y-3">
+              <span className="text-primary font-label-md text-xs sm:text-sm uppercase tracking-widest font-semibold">
                 Ready to Start?
               </span>
-              <h2 className="font-headline-lg text-headline-lg text-on-surface font-bold">
+              <h2 className="font-headline-lg text-3xl sm:text-4xl text-[#061d32] font-extrabold tracking-tight">
                 Schedule Your Visit with Confidence
               </h2>
-              <p className="text-body-md text-on-surface-variant">
+              <p className="text-body-md text-sm sm:text-base text-on-surface-variant">
                 Fill out the form below and our medical coordinator will contact you within 2 business hours to confirm your appointment details.
               </p>
             </div>
@@ -98,7 +98,7 @@ export const AppointmentBooking = () => {
                   onChange={handleChange}
                   onBlur={handleBlur}
                   error={touched.phone && errors.phone}
-                  placeholder="+1 (555) 000-0000"
+                  placeholder="03374005515"
                 />
               </div>
 
@@ -162,7 +162,7 @@ export const AppointmentBooking = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded-lg hover:opacity-90 transition-all shadow-lg shadow-primary/20 font-bold flex items-center justify-center gap-2 disabled:opacity-60 cursor-pointer disabled:cursor-not-allowed"
+                className="w-full bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded-lg btn-center-expand btn-center-expand-dark shadow-lg shadow-primary/20 font-bold flex items-center justify-center gap-2 disabled:opacity-60 cursor-pointer disabled:cursor-not-allowed"
               >
                 {isSubmitting ? (
                   <>

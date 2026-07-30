@@ -62,6 +62,8 @@ export const FormField = ({
           onBlur={onBlur}
           placeholder={placeholder}
           className={baseInputStyles}
+          maxLength={type === 'tel' ? 11 : undefined}
+          inputMode={type === 'tel' ? 'numeric' : undefined}
         />
       )}
 

@@ -24,7 +24,11 @@ export const useAppointmentForm = () => {
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setValues((prev) => ({ ...prev, [name]: value }));
+    let finalValue = value;
+    if (name === 'phone') {
+      finalValue = value.replace(/\D/g, '').slice(0, 11);
+    }
+    setValues((prev) => ({ ...prev, [name]: finalValue }));
 
     // Real-time re-validation for touched field
     if (touched[name]) {
